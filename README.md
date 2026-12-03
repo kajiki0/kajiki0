@@ -2,5 +2,5 @@
 
 #
 
-* interest in: cybersecurity | pentest | low level programming | web applications | game hacking
-* langs: java | python | js | c/c++
+* interest in: cybersecurity | pentest | low level programming | web applications | game hacking 
+* langs:  java  |  python  |  js  |  c/c++
